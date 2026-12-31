@@ -1,0 +1,19 @@
+# fieldservice-device-dashboard-device-dashboard-fieldservice-
+
+> A Go service that publishes field-service device status and queries dashboard metrics.
+
+## What this repository proves
+
+User outcome: A compact Go service for streaming work-order status to a live dashboard.
+Use case: live field status
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: go
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.realtime.channel.create`
+
+Infrai capabilities used: realtime.channel.create, realtime.publish, metrics.query
+Runnable entry points: `main.go`
+Verification sources: `main_test.go`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
